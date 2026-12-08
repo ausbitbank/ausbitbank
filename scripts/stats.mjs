@@ -355,10 +355,13 @@ function languagesCard(data) {
 
   const body = `
   ${frame(width, height, C.pink)}
+  <defs>
+    <clipPath id="bar"><rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}"/></clipPath>
+  </defs>
   <g font-family="${MONO}">
     ${header(width, "// TOP LANGUAGES", "BY BYTES")}
-    <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="6.5" fill="#161626"/>
-    <g clip-path="none">${segments}</g>
+    <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="${barH / 2}" fill="#161626"/>
+    <g clip-path="url(#bar)">${segments}</g>
     ${legend}
     <text x="30" y="223" fill="${C.dim}" font-size="9" letter-spacing="0.4">${esc(
       `${data.originals} original repos · ${(data.totalBytes / 1024 / 1024).toFixed(1)} MB of code`,
