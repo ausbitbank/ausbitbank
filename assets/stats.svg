@@ -1,0 +1,45 @@
+<svg width="440" height="240" viewBox="0 0 440 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>ausbitbank GitHub stats</title>
+
+  
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00FFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#00FFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#9A9AFF" stroke-opacity="0.045"/>
+    </pattern>
+    <clipPath id="card"><rect width="440" height="240" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="440" height="240" fill="#0A0A12"/>
+    <rect width="440" height="240" fill="url(#grid)"/>
+    <ellipse cx="400" cy="10" rx="242.00000000000003" ry="216" fill="url(#glow)"/>
+  </g>
+  <rect x="1" y="1" width="438" height="238" rx="14" stroke="#2A2A44"/>
+  <path d="M18 30V18H30" stroke="#00FFFF" stroke-width="1.6" opacity="0.9"/>
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">
+    
+  <text x="30" y="40" fill="#00FFFF" font-size="11" letter-spacing="2.2">// GITHUB TELEMETRY</text>
+  <text x="410" y="40" fill="#8888AA" font-size="9" letter-spacing="1.6" text-anchor="end">LAST 12 MONTHS</text>
+  <rect x="30" y="52" width="380" height="1" fill="#2A2A44"/>
+    
+      <text x="30" y="100" fill="#00FFFF" font-size="33" font-weight="600" letter-spacing="-0.5">1,271</text>
+      <text x="30" y="117" fill="#8888AA" font-size="9" letter-spacing="1.5">CONTRIBUTIONS</text>
+      <rect x="30" y="127" width="22" height="2" fill="#00FFFF" opacity="0.5"/>
+      <text x="230" y="100" fill="#FFE500" font-size="33" font-weight="600" letter-spacing="-0.5">466</text>
+      <text x="230" y="117" fill="#8888AA" font-size="9" letter-spacing="1.5">STARS EARNED</text>
+      <rect x="230" y="127" width="22" height="2" fill="#FFE500" opacity="0.5"/>
+      <text x="30" y="172" fill="#FF1493" font-size="33" font-weight="600" letter-spacing="-0.5">78</text>
+      <text x="30" y="189" fill="#8888AA" font-size="9" letter-spacing="1.5">PUBLIC REPOS</text>
+      <rect x="30" y="199" width="22" height="2" fill="#FF1493" opacity="0.5"/>
+      <text x="230" y="172" fill="#C77DFF" font-size="33" font-weight="600" letter-spacing="-0.5">155</text>
+      <text x="230" y="189" fill="#8888AA" font-size="9" letter-spacing="1.5">FOLLOWERS</text>
+      <rect x="230" y="199" width="22" height="2" fill="#C77DFF" opacity="0.5"/>
+    <rect x="30" y="204" width="380" height="1" fill="#2A2A44"/>
+    <text x="30" y="223" fill="#8888AA" font-size="9" letter-spacing="0.4">1,031 commits · 131 PRs · 48 issues</text>
+    <text x="410" y="223" fill="#55556E" font-size="9" letter-spacing="1.2" text-anchor="end">@ausbitbank</text>
+  </g>
+  <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"></g>
+</svg>
