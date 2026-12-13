@@ -28,7 +28,7 @@
   <text x="410" y="40" fill="#8888AA" font-size="9" letter-spacing="1.6" text-anchor="end">BY BYTES</text>
   <rect x="30" y="52" width="380" height="1" fill="#2A2A44"/>
     <rect x="30" y="72" width="380" height="13" rx="6.5" fill="#161626"/>
-    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="192.98" height="13" fill="#00FFFF"/><rect x="222.98" y="72" width="125.59" height="13" fill="#FF1493"/><rect x="348.57" y="72" width="20.39" height="13" fill="#FFE500"/><rect x="368.96" y="72" width="14.99" height="13" fill="#BF00FF"/><rect x="383.95" y="72" width="12.59" height="13" fill="#39FF14"/><rect x="396.54" y="72" width="5.50" height="13" fill="#FF6600"/><rect x="402.04" y="72" width="3.43" height="13" fill="#5B8CFF"/><rect x="405.47" y="72" width="4.53" height="13" fill="#55556E"/></g>
+    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="193.43" height="13" fill="#00FFFF"/><rect x="223.43" y="72" width="125.31" height="13" fill="#FF1493"/><rect x="348.74" y="72" width="20.36" height="13" fill="#FFE500"/><rect x="369.10" y="72" width="14.94" height="13" fill="#BF00FF"/><rect x="384.04" y="72" width="12.55" height="13" fill="#39FF14"/><rect x="396.59" y="72" width="5.48" height="13" fill="#FF6600"/><rect x="402.07" y="72" width="3.42" height="13" fill="#5B8CFF"/><rect x="405.49" y="72" width="4.51" height="13" fill="#55556E"/></g>
     
       <rect x="30" y="120" width="8" height="8" rx="1.5" fill="#00FFFF"/>
       <text x="46" y="128" fill="#E0E0FF" font-size="11" letter-spacing="0.2">JavaScript</text>
@@ -54,7 +54,7 @@
       <rect x="230" y="201" width="8" height="8" rx="1.5" fill="#55556E"/>
       <text x="246" y="209" fill="#E0E0FF" font-size="11" letter-spacing="0.2">Other</text>
       <text x="392" y="209" fill="#8888AA" font-size="10" text-anchor="end">1.2%</text>
-    <text x="30" y="223" fill="#8888AA" font-size="9" letter-spacing="0.4">27 original repos · 17.2 MB of code</text>
+    <text x="30" y="223" fill="#8888AA" font-size="9" letter-spacing="0.4">27 original repos · 17.3 MB of code</text>
     <text x="410" y="223" fill="#55556E" font-size="9" letter-spacing="1.2" text-anchor="end">@ausbitbank</text>
   </g>
   <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"></g>
