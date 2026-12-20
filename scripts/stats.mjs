@@ -5,10 +5,11 @@
  * Usage:
  *   GITHUB_TOKEN=$(gh auth token) node scripts/stats.mjs
  *
- * Outputs: assets/stats.svg, assets/languages.svg, assets/signal.svg
+ * Outputs: assets/stats.svg, assets/languages.svg, assets/signal.svg, and
+ * refreshes the "★ N" sub-line of each featured-build card in README.md.
  */
 
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -223,6 +224,7 @@ function summarise(user) {
   return {
     login: user.login,
     name: user.name,
+    repoStars: new Map(repos.map((repo) => [repo.name, repo.stargazerCount])),
     followers: user.followers.totalCount,
     publicRepos: user.publicRepos.totalCount,
     originals: user.repositories.totalCount,
@@ -488,6 +490,24 @@ function signalCard(data) {
   return svg(width, height, body);
 }
 
+/**
+ * Updates the "★ N" sub-line of each featured-build card in README.md with the
+ * repo's current stargazer count. A card is a `<td>…</td>` block; its repo is
+ * read from the card's `data-repo="<owner>/<repo>"` attribute (falling back to
+ * the first github.com/<LOGIN>/<repo> link inside the card). Cards whose repo
+ * is not in repoStars (or that have no star marker) are left untouched.
+ */
+function refreshFeaturedStars(readme, repoStars) {
+  const link = new RegExp(`github\\.com/${LOGIN}/([A-Za-z0-9._-]+)`);
+  return readme.replace(/<td[\s\S]*?<\/td>/g, (card) => {
+    const repo =
+      card.match(/data-repo="[^/"]+\/([^"]+)"/)?.[1] ?? card.match(link)?.[1];
+    const stars = repo && repoStars.get(repo);
+    if (stars === undefined) return card;
+    return card.replace(/★\s+\d[\d,]*/, `★ ${stars}`);
+  });
+}
+
 const user = await fetchData();
 const data = summarise(user);
 
@@ -495,8 +515,15 @@ await writeFile(join(OUT, "stats.svg"), statCard(data));
 await writeFile(join(OUT, "languages.svg"), languagesCard(data));
 await writeFile(join(OUT, "signal.svg"), signalCard(data));
 
+const readmePath = join(ROOT, "README.md");
+const readme = await readFile(readmePath, "utf8");
+const refreshed = refreshFeaturedStars(readme, data.repoStars);
+if (refreshed !== readme) await writeFile(readmePath, refreshed);
+
 console.log(
-  `Wrote stats.svg, languages.svg, signal.svg for @${data.login} — ` +
-    `${data.contributions} contributions, ${data.stars} stars, ` +
-    `${data.currentStreak}d current streak / ${data.longestStreak}d longest.`,
+  `Wrote stats.svg, languages.svg, signal.svg` +
+    (refreshed !== readme ? " and refreshed README featured stars" : "") +
+    ` for @${data.login} — ${data.contributions} contributions, ` +
+    `${data.stars} stars, ${data.currentStreak}d current streak / ` +
+    `${data.longestStreak}d longest.`,
 );

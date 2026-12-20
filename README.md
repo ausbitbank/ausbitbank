@@ -23,14 +23,14 @@ Developer, Hive witness and open-source builder in Australia. I build **[Banksia
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" data-repo="ausbitbank/banksia.io">
       <a href="https://banksia.io"><img src="assets/cards/banksia.webp" alt="Banksia dashboard showing live blocks, markets and governance" width="100%"></a>
       <h3><a href="https://banksia.io">Banksia</a></h3>
       <p>An open-source Hive explorer, wallet and creator toolkit. Live blocks, markets and governance — plus a clean, themeable blog for every account at <code>username.banksia.io</code>.</p>
       <p><code>Vue 3</code> <code>Quasar</code> <code>Local-first</code> <code>Hive</code></p>
-      <sub>★ 13 · live at banksia.io</sub>
+      <sub>★ 16 · live at banksia.io</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" data-repo="ausbitbank/stable-diffusion-discord-bot">
       <a href="https://github.com/ausbitbank/stable-diffusion-discord-bot"><img src="assets/cards/arty.webp" alt="Stable Diffusion Discord Bot artwork" width="100%"></a>
       <h3><a href="https://github.com/ausbitbank/stable-diffusion-discord-bot">Stable Diffusion Discord Bot</a></h3>
       <p>InvokeAI and LM Studio, inside Discord. Prompt-to-image, node graphs, img2img, ControlNet and LLM chat — the bot behind the Arty project.</p>
@@ -39,14 +39,14 @@ Developer, Hive witness and open-source builder in Australia. I build **[Banksia
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" data-repo="ausbitbank/twitch-live-notifier">
       <a href="https://github.com/ausbitbank/twitch-live-notifier"><img src="assets/cards/twitch.webp" alt="Twitch Live to Discord dashboard" width="100%"></a>
       <h3><a href="https://github.com/ausbitbank/twitch-live-notifier">Twitch Live → Discord</a></h3>
       <p>Local-first Twitch alerts for Discord communities. No bot, no cloud account, no Twitch login — a Go dashboard that posts to labelled webhooks.</p>
       <p><code>Go</code> <code>Webhooks</code> <code>Docker</code></p>
       <sub>★ 2 · Windows · Linux · macOS</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" data-repo="ausbitbank/hiveWitness">
       <a href="https://github.com/ausbitbank/hiveWitness"><img src="assets/cards/hivewitness.webp" alt="hiveWitness DankBar widget" width="100%"></a>
       <h3><a href="https://github.com/ausbitbank/hiveWitness">hiveWitness</a></h3>
       <p>Witness rank, votes, stake, power-down and portfolio value, live in your DankBar or on the desktop. A DankMaterialShell plugin.</p>
