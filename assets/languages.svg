@@ -28,7 +28,7 @@
   <text x="410" y="40" fill="#8888AA" font-size="9" letter-spacing="1.6" text-anchor="end">BY BYTES</text>
   <rect x="30" y="52" width="380" height="1" fill="#2A2A44"/>
     <rect x="30" y="72" width="380" height="13" rx="6.5" fill="#161626"/>
-    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="200.11" height="13" fill="#00FFFF"/><rect x="230.11" y="72" width="119.94" height="13" fill="#FF1493"/><rect x="350.05" y="72" width="21.40" height="13" fill="#FFE500"/><rect x="371.45" y="72" width="16.35" height="13" fill="#BF00FF"/><rect x="387.80" y="72" width="11.64" height="13" fill="#39FF14"/><rect x="399.44" y="72" width="4.27" height="13" fill="#FF6600"/><rect x="403.71" y="72" width="2.72" height="13" fill="#5B8CFF"/><rect x="406.42" y="72" width="3.58" height="13" fill="#55556E"/></g>
+    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="199.80" height="13" fill="#00FFFF"/><rect x="229.80" y="72" width="120.27" height="13" fill="#FF1493"/><rect x="350.07" y="72" width="21.46" height="13" fill="#FFE500"/><rect x="371.53" y="72" width="16.31" height="13" fill="#BF00FF"/><rect x="387.85" y="72" width="11.61" height="13" fill="#39FF14"/><rect x="399.46" y="72" width="4.26" height="13" fill="#FF6600"/><rect x="403.72" y="72" width="2.71" height="13" fill="#5B8CFF"/><rect x="406.43" y="72" width="3.57" height="13" fill="#55556E"/></g>
     
       <rect x="30" y="120" width="8" height="8" rx="1.5" fill="#00FFFF"/>
       <text x="46" y="128" fill="#E0E0FF" font-size="11" letter-spacing="0.2">JavaScript</text>
