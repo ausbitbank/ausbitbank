@@ -28,7 +28,7 @@
   <text x="410" y="40" fill="#8888AA" font-size="9" letter-spacing="1.6" text-anchor="end">BY BYTES</text>
   <rect x="30" y="52" width="380" height="1" fill="#2A2A44"/>
     <rect x="30" y="72" width="380" height="13" rx="6.5" fill="#161626"/>
-    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="199.56" height="13" fill="#00FFFF"/><rect x="229.56" y="72" width="121.22" height="13" fill="#FF1493"/><rect x="350.78" y="72" width="21.17" height="13" fill="#FFE500"/><rect x="371.94" y="72" width="16.09" height="13" fill="#BF00FF"/><rect x="388.03" y="72" width="11.45" height="13" fill="#39FF14"/><rect x="399.48" y="72" width="4.20" height="13" fill="#FF6600"/><rect x="403.68" y="72" width="2.67" height="13" fill="#5B8CFF"/><rect x="406.36" y="72" width="3.64" height="13" fill="#55556E"/></g>
+    <g clip-path="url(#bar)"><rect x="30.00" y="72" width="199.72" height="13" fill="#00FFFF"/><rect x="229.72" y="72" width="121.14" height="13" fill="#FF1493"/><rect x="350.86" y="72" width="21.07" height="13" fill="#FFE500"/><rect x="371.92" y="72" width="16.02" height="13" fill="#BF00FF"/><rect x="387.94" y="72" width="11.40" height="13" fill="#39FF14"/><rect x="399.33" y="72" width="4.18" height="13" fill="#FF6600"/><rect x="403.52" y="72" width="2.66" height="13" fill="#5B8CFF"/><rect x="406.18" y="72" width="3.82" height="13" fill="#55556E"/></g>
     
       <rect x="30" y="120" width="8" height="8" rx="1.5" fill="#00FFFF"/>
       <text x="46" y="128" fill="#E0E0FF" font-size="11" letter-spacing="0.2">JavaScript</text>
@@ -38,7 +38,7 @@
       <text x="192" y="155" fill="#8888AA" font-size="10" text-anchor="end">32%</text>
       <rect x="30" y="174" width="8" height="8" rx="1.5" fill="#FFE500"/>
       <text x="46" y="182" fill="#E0E0FF" font-size="11" letter-spacing="0.2">TypeScript</text>
-      <text x="192" y="182" fill="#8888AA" font-size="10" text-anchor="end">5.6%</text>
+      <text x="192" y="182" fill="#8888AA" font-size="10" text-anchor="end">5.5%</text>
       <rect x="30" y="201" width="8" height="8" rx="1.5" fill="#BF00FF"/>
       <text x="46" y="209" fill="#E0E0FF" font-size="11" letter-spacing="0.2">Go</text>
       <text x="192" y="209" fill="#8888AA" font-size="10" text-anchor="end">4.2%</text>
@@ -54,7 +54,7 @@
       <rect x="230" y="201" width="8" height="8" rx="1.5" fill="#55556E"/>
       <text x="246" y="209" fill="#E0E0FF" font-size="11" letter-spacing="0.2">Other</text>
       <text x="392" y="209" fill="#8888AA" font-size="10" text-anchor="end">1.0%</text>
-    <text x="30" y="223" fill="#8888AA" font-size="9" letter-spacing="0.4">27 original repos · 22.5 MB of code</text>
+    <text x="30" y="223" fill="#8888AA" font-size="9" letter-spacing="0.4">27 original repos · 22.7 MB of code</text>
     <text x="410" y="223" fill="#55556E" font-size="9" letter-spacing="1.2" text-anchor="end">@ausbitbank</text>
   </g>
   <g font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"></g>
